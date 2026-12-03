@@ -1,118 +1,47 @@
-# desafio-6-JS
+# Ford Ranger — JavaScript
 
-# 🚗 Ford | Desafio JavaScript
+Projeto acadêmico desenvolvido com HTML, CSS e JavaScript, dando continuidade ao desafio de Front-End. Nesta etapa, as páginas da Ford receberam interações com JavaScript e melhorias de responsividade.
 
-Projeto desenvolvido como desafio prático utilizando **HTML, CSS e
-JavaScript puro**, com foco em:
+## Funcionalidades
 
--   📱 Responsividade\
--   ⚡ Interações dinâmicas\
--   🎨 Interface moderna\
--   🧠 Manipulação do DOM\
--   🛠️ Organização de código
+- Página inicial com carrossel de imagens.
+- Página de lançamento com seleção de veículos e comparação em um modal.
+- Fechamento do modal pelo botão, pelo clique fora ou pela tecla Esc.
+- Formulário de contato com máscaras de telefone e CPF, validação HTML e mensagem de confirmação.
+- Layout adaptado a diferentes tamanhos de tela.
 
-------------------------------------------------------------------------
+O formulário é demonstrativo: os dados são tratados no navegador e não são enviados a uma API. Utilize informações fictícias ao testá-lo.
 
-## 📖 Sobre o projeto
+## Tecnologias
 
-O projeto simula uma **landing page da Ford**, contendo:
+HTML, CSS, JavaScript puro, Git e GitHub Pages.
 
--   ✅ Página inicial responsiva\
--   ✅ Página de lançamento dos veículos\
--   ✅ Comparador dinâmico de carros\
--   ✅ Formulário de contato funcional\
--   ✅ Modal interativo\
--   ✅ Máscaras de CPF e telefone\
--   ✅ Publicação com GitHub Pages
+## Estrutura
 
-------------------------------------------------------------------------
+```text
+css/
+  reset.css
+  style.css
+img/
+js/
+  carousel.js
+  compare.js
+  form.js
+index.html
+lancamento.html
+contato.html
+```
 
-## 🚀 Funcionalidades
+## Como executar
 
-### 🏠 Home
+Clone ou baixe o repositório e abra `index.html` no navegador. Não é necessário instalar dependências.
 
--   Banner principal responsivo\
--   Navegação entre páginas\
--   Layout adaptável para mobile
+A versão publicada está disponível no [GitHub Pages](https://andreiksarli.github.io/desafio-JAVASCRIPT-Andreik-Costa-Dos-Santos-El-Sarli/).
 
-------------------------------------------------------------------------
+## Aprendizado
 
-### 🚘 Lançamento
+O foco foi praticar HTML e CSS, manipulação do DOM, eventos, formulários e responsividade. O trabalho foi organizado nas branches `index`, `lancamento` e `contato`, integradas à `main`.
 
--   Exibição dos modelos Ford Ranger\
--   Seleção de veículos para comparação\
--   Modal de comparação dinâmica\
--   Overlay ao abrir comparação\
--   Fechamento por:
-    -   Botão\
-    -   Clique fora\
-    -   Tecla **ESC**\
--   Tabela responsiva no mobile
-
-------------------------------------------------------------------------
-
-### 📩 Formulário de contato
-
--   ✅ Validação HTML5\
--   📞 Máscara dinâmica de telefone\
--   🪪 Máscara dinâmica de CPF\
--   ⚡ Captura de dados via JavaScript\
--   💬 Mensagem de sucesso\
--   🧱 Classe `Contato`\
--   🖥️ Exibição dos dados no console
-
-------------------------------------------------------------------------
-
-## 🛠️ Tecnologias utilizadas
-
--   HTML5\
--   CSS3\
--   JavaScript (Vanilla)\
--   Git\
--   GitHub\
--   GitHub Pages
-
-------------------------------------------------------------------------
-
-## 📂 Estrutura do projeto
-
-📁 projeto ┣ 📁 css ┣ 📁 img ┣ 📁 js ┣ 📄 index.html ┣ 📄
-lancamento.html ┣ 📄 contato.html ┗ 📄 README.md
-
-------------------------------------------------------------------------
-
-## 📱 Responsividade
-
--   Flexbox\
--   Media Queries\
--   Layout mobile-first\
--   Inputs responsivos\
--   Tabela adaptável
-
-------------------------------------------------------------------------
-
-## 🌳 Git e versionamento
-
-Branches usadas:
-
--   index\
--   lancamento\
--   contato
-
-Merge final na branch main.
-
-------------------------------------------------------------------------
-
-## 🌐 Links
-
-🔗 GitHub Pages\
-https://andreiksarli.github.io/desafio-JAVASCRIPT-Andreik-Costa-Dos-Santos-El-Sarli/
-
-💻 Repositório\
-https://github.com/Andreiksarli/desafio-JAVASCRIPT-Andreik-Costa-Dos-Santos-El-Sarli/
-
-------------------------------------------------------------------------
-
-## 👨‍💻 Autor
+## Autor
 
 Andreik Costa Dos Santos El Sarli
